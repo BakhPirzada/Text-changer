@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Text changer</title>
+    
+    <style>
+        div{
+            height: 300px;
+            width: 400px;
+            border: solid rgb(83, 215, 54) 4px;
+            text-align: center;
+        }
+        #paragraph{
+            font-size: x-large;
+            padding-top: 15%;
+        }
+        #input{
+            height: 35px;
+            padding-left: 3%;
+        }
+        button {
+            height: 40px;
+            width: 100px;
+            background-color: rgb(83, 215, 54);
+            color: white;
+            border: none;
+            border-radius: 10px;
+            transition: transform 0.3s ease;
+        }
+        button:hover {
+            transform: scale(1.1);
+        }
+    </style>
+
+</head>
+<body>
+
+    <center><h1>"Text Changer"</h1></center>
+    <center>
+    <div>
+    <p id="paragraph">This is default text.</p>
+    <input type="text" id="input" placeholder="Enter text to change it">
+    <br><br>
+    <button onclick="changeText()">Change</button>
+    </div>
+    </center>
+
+    <script>
+        function changeText() {
+            let newText = document.getElementById("input").value;
+            if (newText) {
+                document.getElementById("paragraph").innerText = newText;
+            } else {
+                alert("Please enter some text!");
+            }
+        }
+    </script>
+</body>
+</html>
